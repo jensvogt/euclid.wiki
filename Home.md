@@ -46,21 +46,21 @@ internet connection at all.
 
 | Module  | Service                                                                                  | Familiar as      |
 |---------|------------------------------------------------------------------------------------------|------------------|
-| **eam** | Identity: users, groups, accounts, namespaces, roles, JWT sessions, access keys, OIDC/SAML login | IAM              |
-| **eqs** | Queues: delayed and dead-letter delivery, priority-weighted receive, long polling        | SQS              |
-| **ens** | Notifications: publish/subscribe topics that fan out to queues                           | SNS              |
-| **esm** | Storage: buckets and objects, multipart transfer, encryption at rest, lifecycle/archiving | S3               |
-| **ekv** | Key/value store: tables of JSON items, looked up by key and queried by sort-key range    | DynamoDB         |
-| **ess** | Secrets: passwords and connection details, encrypted under an EKM key                    | Secrets Manager  |
-| **ekm** | Key management: cryptographic keys, encrypt/decrypt, TLS certificates                    | KMS              |
-| **eap** | Applications: runs, scales and supervises Java, Python, Node.js, Rust and C++ processes on worker nodes | ECS / App Runner |
-| **eag** | API gateway: publishes paths to the outside world and proxies them to EAP instances      | API Gateway      |
-| **ets** | Transfer: FTP and SFTP endpoints onto ESM buckets                                        | Transfer Family  |
-| **ees** | Events: subscribe to what the other modules publish                                      | EventBridge      |
-| **emo** | Monitoring: metrics, rollups, retention, threshold alerting                              | CloudWatch       |
-| **ead** | Audit: reads the audit trail that every module writes                                    | CloudTrail       |
-| **emm** | Module management: start, stop, restart, instance and thread limits, export/import, backup | -                |
-| **emd** | In-memory database that all modules share, used when no MongoDB is configured            | -                |
+| [**eam**](EAM-Identity) | Identity: users, groups, accounts, namespaces, roles, JWT sessions, access keys, OIDC/SAML login | IAM              |
+| [**eqs**](EQS-Queues) | Queues: delayed and dead-letter delivery, priority-weighted receive, long polling        | SQS              |
+| [**ens**](ENS-Notifications) | Notifications: publish/subscribe topics that fan out to queues                           | SNS              |
+| [**esm**](ESM-Storage) | Storage: buckets and objects, multipart transfer, encryption at rest, lifecycle/archiving | S3               |
+| [**ekv**](EKV-Key-Value-Store) | Key/value store: tables of JSON items, looked up by key and queried by sort-key range    | DynamoDB         |
+| [**ess**](ESS-Secrets) | Secrets: passwords and connection details, encrypted under an EKM key                    | Secrets Manager  |
+| [**ekm**](EKM-Key-Management) | Key management: cryptographic keys, encrypt/decrypt, TLS certificates                    | KMS              |
+| [**eap**](EAP-Applications) | Applications: runs, scales and supervises Java, Python, Node.js, Rust and C++ processes on worker nodes | ECS / App Runner |
+| [**eag**](EAG-API-Gateway) | API gateway: publishes paths to the outside world and proxies them to EAP instances      | API Gateway      |
+| [**ets**](ETS-Transfer) | Transfer: FTP and SFTP endpoints onto ESM buckets                                        | Transfer Family  |
+| [**ees**](EES-Events) | Events: subscribe to what the other modules publish                                      | EventBridge      |
+| [**emo**](EMO-Monitoring) | Monitoring: metrics, rollups, retention, threshold alerting                              | CloudWatch       |
+| [**ead**](EAD-Audit) | Audit: reads the audit trail that every module writes                                    | CloudTrail       |
+| [**emm**](EMM-Module-Management) | Module management: start, stop, restart, instance and thread limits, export/import, backup | -                |
+| [**emd**](EMD-Memory-Database) | In-memory database that all modules share, used when no MongoDB is configured            | -                |
 
 ---
 
